@@ -80,7 +80,7 @@ PostgreSQL Database
 ## 1️⃣ Clone Repository
 
 ```bash
-git clone https://github.com/epavan162/NESTIFY.git
+git clone https://github.com/pavan-kalyan-edagottu/NESTIFY.git
 cd NESTIFY
 ```
 
